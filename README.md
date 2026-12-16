@@ -43,6 +43,7 @@ python3 -m venv .venv
 
 ## Regenerate the figures
 
+Install Arial (regular, italic and bold) for the figure labels and mathematical symbols.
 Run `python -B code/make_figures.py` to render Figures 1–6 and S3–S8 into `rendered_figures/`.
 The command uses the frozen panel CSVs and records their SHA-256 digests. Figures S1 and S2 are
 experimental chromatograms in the Supporting Information. The TOC graphic is supplied as editable SVG,
@@ -119,6 +120,8 @@ The [MIT License](LICENSE) applies to code in code/. [CC BY 4.0](LICENSE-DATA) a
 
 ## Citation
 
-Cite *Structure-Based Prediction of Retention and Peak Shape for Multidimensional Preparative Separation* (manuscript DOI **[to be added]**) and this dataset and code archive, version 1.0.0 (archive DOI **[to be added]**).
+Cite *Structure-Based Prediction of Retention and Peak Shape for Multidimensional Preparative Separation* and the accompanying data and code.
 
 The code and data are maintained in the [GitHub repository](https://github.com/Lydia77git/alkaloid-qsrr-retention-peak-shape).
+
+An archived release with a DOI will be added upon publication.

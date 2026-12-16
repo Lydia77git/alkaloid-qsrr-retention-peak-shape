@@ -19,7 +19,6 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.colors import LinearSegmentedColormap
-from matplotlib.font_manager import findfont
 from matplotlib.lines import Line2D
 from matplotlib.patches import Patch
 from matplotlib.text import Text
@@ -27,6 +26,7 @@ import numpy as np
 import pandas as pd
 
 from paths import ROOT, RESULTS
+from figure_fonts import use_arial
 from figure_paths import panel_csv
 
 FIGURES = ROOT / "rendered_figures"
@@ -47,15 +47,13 @@ def load(name):
 
 
 def style():
-    assert "arial" in findfont("Arial",fallback_to_default=False).lower()
-    plt.rcParams.update({"font.family":"Arial","font.size":7,"axes.labelsize":8,"axes.titlesize":8,
+    use_arial()
+    plt.rcParams.update({"font.size":7,"axes.labelsize":8,"axes.titlesize":8,
         "xtick.labelsize":7,"ytick.labelsize":7,"legend.fontsize":7,"figure.labelsize":7,
         "axes.linewidth":.65,"axes.spines.top":False,"axes.spines.right":False,"axes.edgecolor":INK,
         "axes.labelcolor":INK,"text.color":INK,"xtick.color":INK,"ytick.color":INK,
         "xtick.major.width":.6,"ytick.major.width":.6,"xtick.major.size":2.3,"ytick.major.size":2.3,
         "legend.frameon":False,"pdf.fonttype":42,"figure.facecolor":"white","axes.facecolor":"white",
-        "mathtext.fontset":"custom","mathtext.rm":"Arial","mathtext.it":"Arial:italic","mathtext.bf":"Arial:bold",
-        "mathtext.fallback":None,
         "hatch.linewidth":.55,"figure.constrained_layout.w_pad":.065,"figure.constrained_layout.h_pad":.055})
 
 

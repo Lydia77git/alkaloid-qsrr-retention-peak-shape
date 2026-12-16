@@ -38,6 +38,8 @@ from matplotlib.path import Path as MplPath
 from matplotlib.font_manager import FontProperties
 from PIL import Image, ImageDraw
 
+from figure_fonts import use_arial
+
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 PRIOR = ROOT / 'code/common'
@@ -74,8 +76,8 @@ def record(name, frame, sources, operation='Unchanged saved values; display orde
 
 
 def style():
-    plt.rcParams.update({'font.family':'sans-serif','font.sans-serif':['Arial','DejaVu Sans'],
-        'font.size':7,'axes.labelsize':7.5,'xtick.labelsize':6.7,'ytick.labelsize':6.7,
+    use_arial()
+    plt.rcParams.update({'font.size':7,'axes.labelsize':7.5,'xtick.labelsize':6.7,'ytick.labelsize':6.7,
         'legend.fontsize':6.6,'axes.linewidth':.65,'lines.linewidth':.9,
         'axes.spines.top':False,'axes.spines.right':False,'axes.edgecolor':INK,
         'axes.labelcolor':INK,'text.color':INK,'xtick.color':INK,'ytick.color':INK,
@@ -204,18 +206,55 @@ def figure4():
 
 
 def figure5():
-    a=read('Figure_5A').set_index('Column');b=read('Figure_5B').set_index('Column')
-    c=read('Figure_5C').set_index('Column');d=read('Figure_5D').set_index('Column')
-    fig,axs=four(5.15,(1.05,1.0))
-    for ax,df,cmap,lo,hi,label in [(axs[0,0],a,SEQ,0,a.values.max(),'Normalized |SHAP|'),(axs[1,0],c,DIV,-1,1,'Spearman ρ'),(axs[1,1],d,SEQ,0,1,'Jaccard index')]:
-        im=heatmap(ax,df,cmap,lo,hi)
-        ticks(ax,df.columns,55 if len(df.columns)>10 else 48)
-        ax.set_yticks(range(len(df)),df.index);ax.tick_params(length=0)
-        if len(df.columns)>10:ax.tick_params(axis='x',labelsize=6)
-        cb=fig.colorbar(im,ax=ax,fraction=.035,pad=.02);cb.set_label(label,fontsize=6.7);cb.ax.tick_params(labelsize=6)
-    ax=axs[0,1];ax.bar(range(10),b.r2,color=BLUE,width=.75);ticks(ax,b.index);ax.set_ylim(0,1);ax.set_ylabel('Unified-model $R^2$')
-    save(fig,'Figure_5')
-    for letter,df in [('A',a),('B',b),('C',c),('D',d)]:record('Figure_5'+letter,df.reset_index(),['Figure_5'+letter])
+    """Render the four frozen panels at the aspect ratio of the submitted artwork."""
+    panels = {letter: read('Figure_5' + letter).set_index('Column') for letter in 'ABCD'}
+    width, height = 1871, 1296
+    dpi = 600
+    output_width = 4200
+    output_height = round(output_width * height / width)
+    fig = plt.figure(figsize=(output_width / dpi, output_height / dpi))
+
+    # The submitted layout uses a shared row height and separate colorbar axes.
+    # Use its top-left coordinate system to keep panel geometry fixed at export.
+    def axes(left, top, span):
+        row_height = 442.5
+        return fig.add_axes([left / width, 1 - (top + row_height) / height,
+                             span / width, row_height / height])
+
+    for letter, left, baseline in [('A', 1, 37), ('B', 994, 37),
+                                   ('C', 1, 740), ('D', 994, 740)]:
+        fig.text(left / width, 1 - baseline / height, letter, fontsize=11.7, va='baseline')
+
+    def matrix(letter, left, top, span, bar_left, cmap, lower, upper, label):
+        frame = panels[letter]
+        ax = axes(left, top, span)
+        image = heatmap(ax, frame, cmap, lower, upper)
+        ticks(ax, frame.columns, 55 if letter == 'A' else 48)
+        if letter == 'A':
+            plt.setp(ax.get_xticklabels(), rotation_mode='anchor', fontsize=6.5)
+        ax.set_yticks(range(len(frame)), frame.index)
+        ax.tick_params(length=0, pad=2.5)
+        bar = fig.colorbar(image, cax=axes(bar_left, top, 22))
+        bar.set_label(label, fontsize=6.7, labelpad=3.3)
+        bar.ax.tick_params(labelsize=6)
+
+    matrix('A', 108.5, 54, 680.5, 802.5, SEQ, 0, panels['A'].values.max(), 'Normalized |SHAP|')
+    scores = panels['B']
+    ax = axes(1096.5, 54, 648.5)
+    ax.bar(range(len(scores)), scores.r2, color=BLUE, width=.75)
+    ticks(ax, scores.index)
+    ax.tick_params(axis='x', pad=2.3)
+    ax.set_ylim(0, 1)
+    ax.set_ylabel(r'Unified-model $\mathrm{R}^2$', fontsize=6.7)
+    matrix('C', 108.5, 752.5, 680.5, 802.5, DIV, -1, 1, 'Spearman ρ')
+    matrix('D', 1096.5, 752.5, 648.5, 1758, SEQ, 0, 1, 'Jaccard index')
+
+    save(fig, 'Figure_5')
+    with Image.open(FIG / 'Figure_5.png') as image:
+        image.convert('RGB').save(FIG / 'Figure_5.tif', dpi=(dpi, dpi), compression='tiff_lzw')
+    for letter, frame in panels.items():
+        name = 'Figure_5' + letter
+        record(name, frame.reset_index(), [name])
 
 
 def place_compound_labels(fig, ax, points):

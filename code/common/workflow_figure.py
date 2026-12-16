@@ -22,6 +22,8 @@ from matplotlib.font_manager import FontProperties, findfont
 from matplotlib.patches import FancyArrowPatch, Rectangle
 from PIL import Image, ImageDraw, ImageFont
 
+from figure_fonts import use_arial
+
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "rendered_figures"
 STEM = "Figure_1_workflow"
@@ -39,9 +41,8 @@ PALETTE = {
 
 
 def workflow():
-    findfont("Arial", fallback_to_default=False)
+    use_arial()
     plt.rcParams.update({
-        "font.family": "Arial",
         "font.size": 8.2,
         "svg.fonttype": "none",
         "pdf.fonttype": 42,

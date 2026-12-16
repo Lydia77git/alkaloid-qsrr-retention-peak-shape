@@ -28,6 +28,8 @@ from matplotlib.ticker import NullLocator, FuncFormatter
 import numpy as np
 import pandas as pd
 
+from figure_fonts import use_arial
+
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "data/loading_test"
 OUT = ROOT / "analysis_output/loading_test"
@@ -120,7 +122,8 @@ def summarize(main, dup):
 
 
 def plot(points, labels, path):
-    plt.rcParams.update({"font.family": ["Arial", "DejaVu Sans"], "font.size": 7,
+    use_arial()
+    plt.rcParams.update({"font.size": 7,
                          "axes.spines.top": False, "axes.spines.right": False,
                          "axes.edgecolor": "#666666", "xtick.color": "#555555", "ytick.color": "#555555"})
     fig, axs = plt.subplots(2, 5, figsize=(16.5 / 2.54, 3.7), sharex=True, sharey=True)
