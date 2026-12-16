@@ -1,0 +1,7 @@
+{
+  "bootstrap": 100,
+  "repeats": 10,
+  "folds": 5,
+  "checkpoint_count": 150,
+  "seed": 42
+}

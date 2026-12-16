@@ -1,0 +1,3 @@
+﻿group,n,TN,FP,FN,TP
+AUC ≥ 0.75,12,9,1,1,1
+Other columns,15,4,5,2,4

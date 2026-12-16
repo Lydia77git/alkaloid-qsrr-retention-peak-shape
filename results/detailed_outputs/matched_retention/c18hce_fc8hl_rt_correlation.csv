@@ -1,0 +1,5 @@
+﻿comparison,n,area_sum,Spearman_rho
+C18HCE: predicted vs measured,10,0.766,0.591474410319531
+FC8HL: predicted vs measured,10,0.766,0.8991204081865277
+C18HCE vs FC8HL: predicted,10,0.766,0.6848484848484848
+C18HCE vs FC8HL: measured,10,0.766,0.9415429185569093

@@ -1,0 +1,7 @@
+{
+  "seed": 20261130,
+  "draws_per_size": 1000,
+  "workers": 4,
+  "projected_seconds_for_1000": 5002.710666666667,
+  "elapsed_seconds": 1122.9429156
+}

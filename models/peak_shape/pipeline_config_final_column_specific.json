@@ -1,0 +1,40 @@
+{
+  "relative_percentile": 70.0,
+  "target_recall": 0.6,
+  "random_state": 42,
+  "n_jobs": 1,
+  "min_class_samples": 4,
+  "max_cv_splits": 5,
+  "repeated_cv": 5,
+  "severity_w_median": 0.2,
+  "severity_w_q75": 0.3,
+  "severity_w_q90": 0.5,
+  "severity_clip_min": 0.5,
+  "severity_clip_max": 2.0,
+  "hilic_columns": [
+    "SILICA",
+    "XAmide",
+    "CYS"
+  ],
+  "hilic_injection_volume": 1.0,
+  "default_injection_volume": 3.0,
+  "decision_threshold_grid_min": 0.2,
+  "decision_threshold_grid_max": 0.8,
+  "decision_threshold_grid_step": 0.05,
+  "feature_k_values": [
+    30,
+    60,
+    100,
+    "all"
+  ],
+  "fast_mode": false,
+  "max_descriptor_features": 400,
+  "min_precision_bad": 0.45,
+  "min_recall_bad": 0.4,
+  "min_f1_bad_for_selection": 0.35,
+  "min_balanced_accuracy_for_selection": 0.6,
+  "gray_zone_weighting": true,
+  "gray_zone_mode": "drop",
+  "gray_zone_width": 0.2,
+  "gray_zone_min_weight": 0.3
+}

@@ -1,0 +1,13 @@
+﻿sampling,method,n,source,draws,TOSS_top5_hit,analysis,chance_reference
+random,main,18,R6,1000.0,0.879,Prespecified,0.23809523809523808
+random,main,10,R6,1000.0,0.706,Descriptive R6,0.23809523809523808
+random,amplified,18,R6,1000.0,0.86,Prespecified,0.23809523809523808
+random,amplified,10,R6,1000.0,0.644,Descriptive R6,0.23809523809523808
+random,new_amplified,18,R7,1000.0,0.768,Post hoc,0.23809523809523808
+random,new_amplified,10,R7,1000.0,0.571,Post hoc,0.23809523809523808
+clustered,main,18,R7,1000.0,0.838,Post hoc,0.23809523809523808
+clustered,main,10,R7,1000.0,0.731,Post hoc,0.23809523809523808
+clustered,amplified,18,Not evaluated,,,Not evaluated,0.23809523809523808
+clustered,amplified,10,Not evaluated,,,Not evaluated,0.23809523809523808
+clustered,new_amplified,18,R7,1000.0,0.667,Post hoc,0.23809523809523808
+clustered,new_amplified,10,R7,1000.0,0.557,Post hoc,0.23809523809523808

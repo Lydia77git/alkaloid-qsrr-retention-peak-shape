@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+rendered_figures/
+.ipynb_checkpoints/
+Thumbs.db
+.DS_Store
+logs/
+checkpoints/
+analysis_output/

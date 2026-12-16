@@ -1,0 +1,2 @@
+﻿Column_1,Column_2,n,matched_area_sum,rho_predicted,rho_measured,R5_n,R5_matched_area_sum,R5_rho_predicted,R5_rho_measured,R5_eligible_n_ge_6,R5_delta_abs_rho,R5_measured_abs_rho_band
+C8CE,FC8HL,9,0.7450999999999999,0.7999999999999999,0.5466297988944906,9,0.7450999999999999,0.7999999999999999,0.5466297988944906,True,0.2533702011055093,0.4–<0.7

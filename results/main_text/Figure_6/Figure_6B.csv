@@ -1,0 +1,8 @@
+﻿Pair,U5_shortlist,rank_scheme_S_A,rank_scheme_S_B,rank_scheme_S_C,C_top5
+C18HCE × FC8HL,True,1,8,10,False
+C8CE × NBA,True,2,1,2,True
+C18HCE × HSCX,True,3,5,5,True
+C18HCE × C8CE,True,4,4,4,True
+NBA × HSCX,True,5,2,6,False
+C8CE × FC8HL,False,9,11,1,True
+HSCX × FC8HL,False,12,7,3,True

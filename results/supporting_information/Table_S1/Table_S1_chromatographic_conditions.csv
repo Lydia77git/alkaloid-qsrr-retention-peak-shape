@@ -1,0 +1,11 @@
+﻿Mode,Column,Injection,Mobile phase A,Mobile phase B,Gradient,Detection,Temperature
+RPLC,C18HD,3 uL,0.1% formic acid/acetonitrile,0.1% formic acid/water,"0-8 min, 5-50% A",280 nm,30 deg C
+RPLC,C18HCE,3 uL,0.1% formic acid/acetonitrile,0.1% formic acid/water,"0-8 min, 5-35% A",280 nm,30 deg C
+RPLC,C8CE,3 uL,0.1% formic acid/acetonitrile,0.1% formic acid/water,"0-8 min, 10-95% A",280 nm,30 deg C
+RPLC,NBA,3 uL,0.1% formic acid/acetonitrile,0.1% formic acid/water,"0-8 min, 10-40% A",280 nm,30 deg C
+RPLC,PHPCE,3 uL,0.1% formic acid/acetonitrile,0.1% formic acid/water,"0-8 min, 10-60% A",280 nm,30 deg C
+HILIC,SILICA,1 uL,"90% acetonitrile-water, 10 mM NH4FA",10 mM aqueous NH4FA,"0-8 min, 100-60% A",280 nm,30 deg C
+HILIC,XAmide,1 uL,"90% acetonitrile-water, 10 mM NH4FA",10 mM aqueous NH4FA,"0-8 min, 100-80% A",280 nm,30 deg C
+HILIC,CYS,1 uL,"90% acetonitrile-water, 10 mM NH4FA",10 mM aqueous NH4FA,"0-8 min, 100-85% A",280 nm,30 deg C
+IEX/mixed mode,HSCX,3 uL,"90% acetonitrile-water, 10 mM NH4FA",10 mM aqueous NH4FA,"0-8 min, 30-95% A",280 nm,30 deg C
+IEX/mixed mode,FC8HL,3 uL,"90% acetonitrile-water, 10 mM NH4FA",10 mM aqueous NH4FA,"0-8 min, 80-100% A",280 nm,30 deg C

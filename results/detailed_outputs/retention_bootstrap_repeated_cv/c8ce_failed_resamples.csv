@@ -1,0 +1,40 @@
+﻿column,method,repeat,fold,seed,compound_ids,reasons,n_member_records
+C8CE,bootstrap,9,0,42,N29,Box-Cox inverse outside domain,1
+C8CE,bootstrap,16,0,42,N29,Box-Cox inverse outside domain,1
+C8CE,bootstrap,17,0,42,N29,Box-Cox inverse outside domain,1
+C8CE,bootstrap,18,0,42,N29,Box-Cox inverse outside domain,1
+C8CE,bootstrap,20,0,42,N29,Box-Cox inverse outside domain,1
+C8CE,bootstrap,25,0,42,K10; N44,Box-Cox inverse outside domain,2
+C8CE,bootstrap,32,0,42,N29,Box-Cox inverse outside domain,1
+C8CE,bootstrap,34,0,42,N29,Box-Cox inverse outside domain,1
+C8CE,bootstrap,38,0,42,K10; N29; N44,Box-Cox inverse outside domain,3
+C8CE,bootstrap,41,0,42,N29,Box-Cox inverse outside domain,1
+C8CE,bootstrap,43,0,42,N29,Box-Cox inverse outside domain,1
+C8CE,bootstrap,44,0,42,K10; N44,Box-Cox inverse outside domain,2
+C8CE,bootstrap,48,0,42,N29,Box-Cox inverse outside domain,1
+C8CE,bootstrap,53,0,42,N29,Box-Cox inverse outside domain,1
+C8CE,bootstrap,54,0,42,N14; N29,Box-Cox inverse outside domain,2
+C8CE,bootstrap,59,0,42,N29,Box-Cox inverse outside domain,1
+C8CE,bootstrap,66,0,42,N29,Box-Cox inverse outside domain,1
+C8CE,bootstrap,70,0,42,K10; N12; N29; N44,Box-Cox inverse outside domain,4
+C8CE,bootstrap,71,0,42,N29,Box-Cox inverse outside domain,1
+C8CE,bootstrap,74,0,42,K10; N44,Box-Cox inverse outside domain,2
+C8CE,bootstrap,75,0,42,N29,Box-Cox inverse outside domain,1
+C8CE,bootstrap,78,0,42,N29,Box-Cox inverse outside domain,1
+C8CE,bootstrap,81,0,42,N29,Box-Cox inverse outside domain,1
+C8CE,bootstrap,87,0,42,N29,Box-Cox inverse outside domain,1
+C8CE,bootstrap,92,0,42,N29,Box-Cox inverse outside domain,1
+C8CE,bootstrap,93,0,42,N29,Box-Cox inverse outside domain,1
+C8CE,bootstrap,94,0,42,N29,Box-Cox inverse outside domain,1
+C8CE,bootstrap,95,0,42,K10; N44,Box-Cox inverse outside domain,2
+C8CE,repeated_cv,1,2,42,N29,Box-Cox inverse outside domain,1
+C8CE,repeated_cv,2,2,42,N29,Box-Cox inverse outside domain,1
+C8CE,repeated_cv,2,4,42,K10; N44,Box-Cox inverse outside domain,2
+C8CE,repeated_cv,3,4,42,N29,Box-Cox inverse outside domain,1
+C8CE,repeated_cv,4,4,42,N29,Box-Cox inverse outside domain,1
+C8CE,repeated_cv,5,3,42,N29,Box-Cox inverse outside domain,1
+C8CE,repeated_cv,6,2,42,N29,Box-Cox inverse outside domain,1
+C8CE,repeated_cv,7,4,42,N29,Box-Cox inverse outside domain,1
+C8CE,repeated_cv,8,4,42,N29,Box-Cox inverse outside domain,1
+C8CE,repeated_cv,9,2,42,N29,Box-Cox inverse outside domain,1
+C8CE,repeated_cv,10,4,42,N29,Box-Cox inverse outside domain,1

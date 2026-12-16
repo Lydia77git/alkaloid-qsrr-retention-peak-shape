@@ -1,0 +1,9 @@
+﻿claim,method,metric,label,n,value,threshold,passes
+二维短名单,main,TOSS_top5_hit,TOSS 前五命中率,18,0.879,0.5,True
+二维短名单,main,TOSS_rank_rho,TOSS 排名 Spearman 中位数,18,0.8246753246753247,0.5,True
+二维短名单,amplified,TOSS_top5_hit,TOSS 前五命中率,18,0.86,0.5,True
+二维短名单,amplified,TOSS_rank_rho,TOSS 排名 Spearman 中位数,18,0.7766233766233767,0.5,True
+单柱排序,main,CSS_top2_hit,CSS 前二命中率,18,0.663,0.5,True
+单柱排序,main,CSS_rank_rho,CSS 排名 Spearman 中位数,18,0.8214285714285715,0.5,True
+单柱排序,amplified,CSS_top2_hit,CSS 前二命中率,18,0.613,0.5,True
+单柱排序,amplified,CSS_rank_rho,CSS 排名 Spearman 中位数,18,0.7857142857142859,0.5,True

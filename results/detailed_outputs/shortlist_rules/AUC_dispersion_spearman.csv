@@ -1,0 +1,7 @@
+﻿scope,n_columns,metric,rho
+all,10,IQR,0.28484848484848485
+all,10,Q70_minus_median,0.5393939393939393
+all,10,Q90_minus_median,0.6848484848484848
+non_HILIC,7,IQR,0.5357142857142858
+non_HILIC,7,Q70_minus_median,0.8214285714285715
+non_HILIC,7,Q90_minus_median,0.7500000000000002

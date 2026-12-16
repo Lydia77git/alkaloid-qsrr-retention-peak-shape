@@ -1,0 +1,14 @@
+﻿column,descriptor,n,top5,Pearson_r_JSON,Spearman_rho,Pearson_sign,Spearman_sign,sign_status
+C18HCE,SMR_VSA3,101,False,-0.017883998273277222,0.47918133824666975,negative,positive,different
+C18HCE,fr_Ar_NH,101,False,-0.24660035345792644,0.5103137917196062,negative,positive,different
+C18HD,fr_allylic_oxid,101,False,0.27112688276145,-0.344381398874524,positive,negative,different
+C8CE,fr_methoxy,84,False,-0.013995932369917466,0.3445675691761007,negative,positive,different
+NBA,fr_Ar_NH,101,False,0.26194304428931703,-0.4541902698028054,positive,negative,different
+PHPCE,fr_allylic_oxid,101,False,0.49431564573980685,-0.0024766973528090623,positive,negative,different
+SILICA,BCUT2D_LOGPHI,100,False,-0.09257853724588869,0.02303685657062947,negative,positive,different
+SILICA,NumAliphaticRings,100,False,-0.3003730742079477,0.5240101547206499,negative,positive,different
+HSCX,MinPartialCharge,87,True,-0.5808861333284506,0.32020551904856465,negative,positive,different
+HSCX,VSA_EState8,87,False,-0.29226921796904587,0.3032429452441114,negative,positive,different
+HSCX,fr_NH0,87,True,0.5997744866882825,-0.035815990741314065,positive,negative,different
+FC8HL,NumSaturatedHeterocycles,78,False,-0.10747118476482552,0.6724570301542747,negative,positive,different
+FC8HL,fr_NH0,78,False,0.015192119358321576,-0.1314576205124047,positive,negative,different

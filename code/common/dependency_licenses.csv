@@ -1,0 +1,43 @@
+Package,Version,Primary license,Distribution evidence
+catboost,1.2.8,Apache-2.0,Installed distribution metadata (License or Classifier)
+cloudpickle,3.1.2,BSD-3-Clause,cloudpickle-3.1.2.dist-info/licenses/LICENSE
+colorama,0.4.6,BSD-3-Clause,colorama-0.4.6.dist-info/licenses/LICENSE.txt
+contourpy,1.3.0,BSD-3-Clause,contourpy-1.3.0.dist-info/LICENSE
+cycler,0.12.1,BSD-3-Clause,cycler-0.12.1.dist-info/LICENSE
+et_xmlfile,2.0.0,MIT,"et_xmlfile-2.0.0.dist-info/LICENCE.python, et_xmlfile-2.0.0.dist-info/LICENCE.rst"
+fonttools,4.60.1,MIT,"fonttools-4.60.1.dist-info/licenses/LICENSE, fonttools-4.60.1.dist-info/licenses/LICENSE.external"
+graphviz,0.21,MIT,MIT
+importlib_resources,6.5.2,Apache-2.0,importlib_resources-6.5.2.dist-info/LICENSE
+joblib,1.5.2,BSD-3-Clause,joblib-1.5.2.dist-info/licenses/LICENSE.txt
+kiwisolver,1.4.7,BSD-3-Clause,kiwisolver-1.4.7.dist-info/LICENSE
+lightgbm,4.6.0,MIT,lightgbm-4.6.0.dist-info/licenses/LICENSE
+llvmlite,0.43.0,BSD-2-Clause,"llvmlite-0.43.0.dist-info/LICENSE, llvmlite-0.43.0.dist-info/LICENSE.thirdparty"
+matplotlib,3.9.4,Matplotlib License (PSF-based),matplotlib-3.9.4.dist-info/LICENSE
+narwhals,2.12.0,MIT,narwhals-2.12.0.dist-info/licenses/LICENSE.md
+numba,0.60.0,BSD-2-Clause,"numba-0.60.0.dist-info/LICENSE, numba-0.60.0.dist-info/LICENSES.third-party"
+numpy,1.24.3,BSD-3-Clause,"numpy-1.24.3.dist-info/LICENSE.txt, numpy-1.24.3.dist-info/LICENSES_bundled.txt"
+openpyxl,3.1.5,MIT,openpyxl-3.1.5.dist-info/LICENCE.rst
+packaging,25.0,Apache-2.0 OR BSD-2-Clause,"packaging-25.0.dist-info/licenses/LICENSE, packaging-25.0.dist-info/licenses/LICENSE.APACHE, packaging-25.0.dist-info/licenses/LICENSE.BSD"
+pandas,2.3.3,BSD-3-Clause,pandas-2.3.3.dist-info/LICENSE
+pillow,11.3.0,MIT-CMU,MIT-CMU
+pip,25.3,MIT,MIT
+plotly,6.5.0,MIT,plotly-6.5.0.dist-info/licenses/LICENSE.txt
+pyparsing,3.2.5,MIT,MIT
+python-dateutil,2.9.0.post0,Apache-2.0 OR BSD-3-Clause,python_dateutil-2.9.0.post0.dist-info/LICENSE
+pytz,2025.2,MIT,pytz-2025.2.dist-info/LICENSE.txt
+rdkit-pypi,2022.9.5,BSD-3-Clause,rdkit_pypi-2022.9.5.dist-info/LICENSE.md
+scikit-learn,1.6.1,BSD-3-Clause,scikit_learn-1.6.1.dist-info/COPYING
+scipy,1.13.1,BSD-3-Clause,scipy-1.13.1.dist-info/LICENSE.txt
+seaborn,0.13.2,BSD-3-Clause,seaborn-0.13.2.dist-info/LICENSE.md
+setuptools,80.9.0,MIT,MIT
+shap,0.49.1,MIT,shap-0.49.1.dist-info/licenses/LICENSE
+six,1.17.0,MIT,six-1.17.0.dist-info/LICENSE
+slicer,0.0.8,MIT,slicer-0.0.8.dist-info/LICENSE
+tabulate,0.9.0,MIT,tabulate-0.9.0.dist-info/LICENSE
+threadpoolctl,3.6.0,BSD-3-Clause,threadpoolctl-3.6.0.dist-info/licenses/LICENSE
+tqdm,4.67.3,MPL-2.0 AND MIT,tqdm-4.67.3.dist-info/licenses/LICENCE
+typing_extensions,4.15.0,PSF-2.0,PSF-2.0
+tzdata,2025.2,Apache-2.0,tzdata-2025.2.dist-info/licenses/LICENSE
+wheel,0.45.1,MIT,wheel-0.45.1.dist-info/LICENSE.txt
+xgboost,2.1.4,Apache-2.0,Installed distribution metadata (License or Classifier)
+zipp,3.23.0,MIT,MIT

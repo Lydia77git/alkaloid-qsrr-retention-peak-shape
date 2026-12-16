@@ -1,0 +1,51 @@
+{
+  "title": "Data and code for: Structure-Based Prediction of Retention and Peak Shape for Multidimensional Preparative Separation",
+  "description": "<p>Data, fitted models, code and numerical results for the article <em>Structure-Based Prediction of Retention and Peak Shape for Multidimensional Preparative Separation</em>.</p><p>The archive contains retention times and USP tailing factors of 101 alkaloids on ten HPLC systems, their RDKit descriptors, the column-specific retention models and peak-shape classifiers, real-sample data for 18 compounds of an alkaloid fraction of <em>Corydalis decumbens</em>, the loading-test exports, and the scripts and result tables behind the tables and figures of the article and its Supporting Information. Code is released under the MIT License; data and results under CC BY 4.0.</p><p>The record-level license (CC BY 4.0) applies to the data, models and results (folders data/, models/, results/); the code in code/ is released under the MIT License (file LICENSE).</p>",
+  "keywords": [
+    "quantitative structure-retention relationship",
+    "QSRR",
+    "peak-shape risk",
+    "multidimensional preparative separation",
+    "chromatographic column screening",
+    "alkaloids",
+    "Corydalis decumbens"
+  ],
+  "license": "cc-by-4.0",
+  "version": "1.0.0",
+  "upload_type": "dataset",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Liu, Dian",
+      "affiliation": "Key Laboratory of Phytochemistry and Natural Medicines, Dalian Institute of Chemical Physics, Chinese Academy of Sciences, Dalian 116023, China"
+    },
+    {
+      "name": "Zeng, Jie",
+      "affiliation": "Key Laboratory of Phytochemistry and Natural Medicines, Dalian Institute of Chemical Physics, Chinese Academy of Sciences, Dalian 116023, China"
+    },
+    {
+      "name": "Huang, Feifei",
+      "affiliation": "Jiangxi Provincial Key Laboratory for Pharmacodynamic Material Basis of Traditional Chinese Medicine, Ganjiang Chinese Medicine Innovation Center, Nanchang 330000, China"
+    },
+    {
+      "name": "Han, Yang",
+      "affiliation": "Key Laboratory of Phytochemistry and Natural Medicines, Dalian Institute of Chemical Physics, Chinese Academy of Sciences, Dalian 116023, China"
+    },
+    {
+      "name": "Wang, Cheng",
+      "affiliation": "Jiangxi Provincial Key Laboratory for Pharmacodynamic Material Basis of Traditional Chinese Medicine, Ganjiang Chinese Medicine Innovation Center, Nanchang 330000, China"
+    },
+    {
+      "name": "Gong, Hui",
+      "affiliation": "Dalian Polytechnic University, Dalian 116023, China"
+    },
+    {
+      "name": "Liu, Yanfang",
+      "affiliation": "Key Laboratory of Phytochemistry and Natural Medicines, Dalian Institute of Chemical Physics, Chinese Academy of Sciences, Dalian 116023, China"
+    },
+    {
+      "name": "Liang, Xinmiao",
+      "affiliation": "Jiangxi Provincial Key Laboratory for Pharmacodynamic Material Basis of Traditional Chinese Medicine, Ganjiang Chinese Medicine Innovation Center, Nanchang 330000, China"
+    }
+  ]
+}

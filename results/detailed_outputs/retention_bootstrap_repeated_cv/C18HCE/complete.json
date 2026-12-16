@@ -1,0 +1,7 @@
+{
+  "bootstrap": 100,
+  "repeats": 10,
+  "folds": 5,
+  "seed": 42,
+  "elapsed_sec": 5103.811727600002
+}

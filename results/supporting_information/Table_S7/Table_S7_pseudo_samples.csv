@@ -1,0 +1,111 @@
+﻿Error basis,Sample size,Metric,draws,q025,median,q975,hits,hit_rate,Sampling,pool_abs_rho_band,n_pairs_per_draw,draw_median_q025,draw_median_median,draw_median_q975,Source,seed,Interpretation
+All-compound error amplification,10,TOSS rank Spearman rho,1000.0,0.1594480519480519,0.6383116883116883,0.8831168831168831,,,random,,,,,,R6,20261130.0,Descriptive
+All-compound error amplification,10,Integrated2D_B rank Spearman rho,1000.0,0.7584415584415585,0.8987012987012987,0.9649350649350648,,,random,,,,,,R6,20261130.0,Descriptive
+All-compound error amplification,10,CSS rank Spearman rho,1000.0,0.0,0.642857142857143,0.9642857142857144,,,random,,,,,,R6,20261130.0,Descriptive
+All-compound error amplification,10,TOSS top-five hit rate,1000.0,,,,644.0,0.644,random,,,,,,R6,20261130.0,Descriptive
+All-compound error amplification,10,Integrated2D_B top-five hit rate,1000.0,,,,881.0,0.881,random,,,,,,R6,20261130.0,Descriptive
+All-compound error amplification,10,CSS top-two hit rate,1000.0,,,,525.0,0.525,random,,,,,,R6,20261130.0,Descriptive
+All-compound error amplification,18,TOSS rank Spearman rho,1000.0,0.4674999999999999,0.7766233766233767,0.9272727272727272,,,random,,,,,,R6,20261130.0,Prespecified decision
+All-compound error amplification,18,Integrated2D_B rank Spearman rho,1000.0,0.8441233766233766,0.9389610389610388,0.9805194805194803,,,random,,,,,,R6,20261130.0,Descriptive
+All-compound error amplification,18,CSS rank Spearman rho,1000.0,0.3214285714285715,0.7857142857142859,1.0,,,random,,,,,,R6,20261130.0,Prespecified decision
+All-compound error amplification,18,TOSS top-five hit rate,1000.0,,,,860.0,0.86,random,,,,,,R6,20261130.0,Prespecified decision
+All-compound error amplification,18,Integrated2D_B top-five hit rate,1000.0,,,,978.0,0.978,random,,,,,,R6,20261130.0,Descriptive
+All-compound error amplification,18,CSS top-two hit rate,1000.0,,,,613.0,0.613,random,,,,,,R6,20261130.0,Prespecified decision
+LOO / holdout,10,TOSS rank Spearman rho,1000.0,0.2674999999999999,0.7051948051948052,0.9025974025974024,,,random,,,,,,R6,20261130.0,Descriptive
+LOO / holdout,10,Integrated2D_B rank Spearman rho,1000.0,0.792142857142857,0.916883116883117,0.9727597402597402,,,random,,,,,,R6,20261130.0,Descriptive
+LOO / holdout,10,CSS rank Spearman rho,1000.0,0.1071428571428571,0.7142857142857144,0.9642857142857144,,,random,,,,,,R6,20261130.0,Descriptive
+LOO / holdout,10,TOSS top-five hit rate,1000.0,,,,706.0,0.706,random,,,,,,R6,20261130.0,Descriptive
+LOO / holdout,10,Integrated2D_B top-five hit rate,1000.0,,,,918.0,0.918,random,,,,,,R6,20261130.0,Descriptive
+LOO / holdout,10,CSS top-two hit rate,1000.0,,,,588.0,0.588,random,,,,,,R6,20261130.0,Descriptive
+LOO / holdout,18,TOSS rank Spearman rho,1000.0,0.5454220779220779,0.8246753246753247,0.9468181818181818,,,random,,,,,,R6,20261130.0,Prespecified decision
+LOO / holdout,18,Integrated2D_B rank Spearman rho,1000.0,0.8597402597402597,0.951948051948052,0.9857142857142858,,,random,,,,,,R6,20261130.0,Descriptive
+LOO / holdout,18,CSS rank Spearman rho,1000.0,0.3928571428571429,0.8214285714285715,1.0,,,random,,,,,,R6,20261130.0,Prespecified decision
+LOO / holdout,18,TOSS top-five hit rate,1000.0,,,,879.0,0.879,random,,,,,,R6,20261130.0,Prespecified decision
+LOO / holdout,18,Integrated2D_B top-five hit rate,1000.0,,,,987.0,0.987,random,,,,,,R6,20261130.0,Descriptive
+LOO / holdout,18,CSS top-two hit rate,1000.0,,,,663.0,0.663,random,,,,,,R6,20261130.0,Prespecified decision
+Nested T1 predictions,10,TOSS rank Spearman rho,1000.0,0.2284090909090909,0.6740259740259741,0.8948376623376624,,,random,,,,,,R6,20261130.0,Descriptive
+Nested T1 predictions,10,Integrated2D_B rank Spearman rho,1000.0,0.7622727272727272,0.903896103896104,0.9688311688311688,,,random,,,,,,R6,20261130.0,Descriptive
+Nested T1 predictions,10,CSS rank Spearman rho,1000.0,0.0348214285714286,0.6785714285714287,0.9642857142857144,,,random,,,,,,R6,20261130.0,Descriptive
+Nested T1 predictions,10,TOSS top-five hit rate,1000.0,,,,671.0,0.671,random,,,,,,R6,20261130.0,Descriptive
+Nested T1 predictions,10,Integrated2D_B top-five hit rate,1000.0,,,,877.0,0.877,random,,,,,,R6,20261130.0,Descriptive
+Nested T1 predictions,10,CSS top-two hit rate,1000.0,,,,568.0,0.568,random,,,,,,R6,20261130.0,Descriptive
+Nested T1 predictions,18,TOSS rank Spearman rho,1000.0,0.5687662337662338,0.8194805194805195,0.9402597402597404,,,random,,,,,,R6,20261130.0,Descriptive
+Nested T1 predictions,18,Integrated2D_B rank Spearman rho,1000.0,0.8739935064935064,0.948051948051948,0.980551948051948,,,random,,,,,,R6,20261130.0,Descriptive
+Nested T1 predictions,18,CSS rank Spearman rho,1000.0,0.2857142857142857,0.8214285714285715,1.0,,,random,,,,,,R6,20261130.0,Descriptive
+Nested T1 predictions,18,TOSS top-five hit rate,1000.0,,,,879.0,0.879,random,,,,,,R6,20261130.0,Descriptive
+Nested T1 predictions,18,Integrated2D_B top-five hit rate,1000.0,,,,967.0,0.967,random,,,,,,R6,20261130.0,Descriptive
+Nested T1 predictions,18,CSS top-two hit rate,1000.0,,,,711.0,0.711,random,,,,,,R6,20261130.0,Descriptive
+All-compound error amplification,10,Absolute intercolumn Spearman rho difference,1000.0,-0.4363982289440011,0.0121396614974067,0.4848484848484847,,,random,<0.4,5.0,-0.208252391251557,0.0138785081940887,0.2787878787878787,R6,20261130.0,Descriptive
+All-compound error amplification,10,Absolute intercolumn Spearman rho difference,1000.0,-0.4808101606855248,0.012121212121212,0.4606060606060605,,,random,0.4–<0.7,8.0,-0.1878787878787878,0.0181818181818181,0.2684182278452368,R6,20261130.0,Descriptive
+All-compound error amplification,10,Absolute intercolumn Spearman rho difference,1000.0,-0.4484848484848485,-0.0727272727272726,0.2545454545454545,,,random,≥0.7,8.0,-0.2790909090909091,-0.0727272727272728,0.0181818181818182,R6,20261130.0,Descriptive
+All-compound error amplification,18,Absolute intercolumn Spearman rho difference,1000.0,-0.3446852425180598,0.0164559117262037,0.3601650587242819,,,random,<0.4,5.0,-0.1311552709218726,0.0185758513931888,0.2043343653250773,R6,20261130.0,Descriptive
+All-compound error amplification,18,Absolute intercolumn Spearman rho difference,1000.0,-0.4313781179916938,0.0111232882254126,0.3433043148867709,,,random,0.4–<0.7,8.0,-0.1238563590332354,0.0230529353322517,0.2026853068583456,R6,20261130.0,Descriptive
+All-compound error amplification,18,Absolute intercolumn Spearman rho difference,1000.0,-0.313159879879853,-0.0763673890608873,0.1630546955624354,,,random,≥0.7,8.0,-0.1940402476780186,-0.0816467195179947,-0.0177850374106775,R6,20261130.0,Descriptive
+LOO / holdout,10,Absolute intercolumn Spearman rho difference,1000.0,-0.4242424242424242,0.0179049090510558,0.4363636363636363,,,random,<0.4,5.0,-0.1939393939393939,0.0230063160373869,0.2677611752084444,R6,20261130.0,Descriptive
+LOO / holdout,10,Absolute intercolumn Spearman rho difference,1000.0,-0.4484848484848484,0.0363636363636363,0.4484848484848484,,,random,0.4–<0.7,8.0,-0.1515345233601559,0.0447073457186647,0.2696774823681226,R6,20261130.0,Descriptive
+LOO / holdout,10,Absolute intercolumn Spearman rho difference,1000.0,-0.3515151515151515,-0.0363636363636363,0.2472549665937921,,,random,≥0.7,8.0,-0.2183333333333333,-0.0424242424242423,0.0410248698764713,R6,20261130.0,Descriptive
+LOO / holdout,18,Absolute intercolumn Spearman rho difference,1000.0,-0.3387228456125193,0.0185758513931888,0.3178534571723426,,,random,<0.4,5.0,-0.1166997566862554,0.0225068377301906,0.1858786287814787,R6,20261130.0,Descriptive
+LOO / holdout,18,Absolute intercolumn Spearman rho difference,1000.0,-0.4057857219700915,0.0350877192982456,0.3312425108619815,,,random,0.4–<0.7,8.0,-0.0776475989557441,0.0514421105285301,0.2271062020683552,R6,20261130.0,Descriptive
+LOO / holdout,18,Absolute intercolumn Spearman rho difference,1000.0,-0.2331747092093979,-0.0350877192982455,0.1736899588269116,,,random,≥0.7,8.0,-0.1517151899973547,-0.0399837514093761,0.0093089094545816,R6,20261130.0,Descriptive
+Nested T1 predictions,10,Absolute intercolumn Spearman rho difference,1000.0,-0.4363636363636363,0.0,0.430327936960892,,,random,<0.4,5.0,-0.206060606060606,0.0,0.2303030303030303,R6,20261130.0,Descriptive
+Nested T1 predictions,10,Absolute intercolumn Spearman rho difference,1000.0,-0.4484848484848485,-0.0038504668325573,0.4470796378418324,,,random,0.4–<0.7,8.0,-0.1878910105905168,-0.006060606060606,0.2022346736819115,R6,20261130.0,Descriptive
+Nested T1 predictions,10,Absolute intercolumn Spearman rho difference,1000.0,-0.4848484848484848,-0.0848484848484847,0.2424242424242423,,,random,≥0.7,8.0,-0.2954721910001189,-0.0909090909090908,0.0121212121212122,R6,20261130.0,Descriptive
+Nested T1 predictions,18,Absolute intercolumn Spearman rho difference,1000.0,-0.3756449948400412,0.0,0.3042979405103459,,,random,<0.4,5.0,-0.1373543374211766,0.0020312062652514,0.162957976310371,R6,20261130.0,Descriptive
+Nested T1 predictions,18,Absolute intercolumn Spearman rho difference,1000.0,-0.3367911052270766,-0.0106127953679897,0.2980769128155758,,,random,0.4–<0.7,8.0,-0.1360131171952137,-0.0078166856274922,0.1352073222920811,R6,20261130.0,Descriptive
+Nested T1 predictions,18,Absolute intercolumn Spearman rho difference,1000.0,-0.3266127635820839,-0.0846233230134159,0.1465470257604438,,,random,≥0.7,8.0,-0.2074685306476232,-0.0866741168652088,-0.0193403380432387,R6,20261130.0,Descriptive
+LOO / holdout,10,TOSS rank Spearman rho,1000.0,0.0904220779220779,0.6779220779220779,0.9052272727272728,,,clustered,,,,,,R7,20261201.0,Post hoc sensitivity
+LOO / holdout,10,Integrated2D_B rank Spearman rho,1000.0,0.7869480519480518,0.9090909090909092,0.974025974025974,,,clustered,,,,,,R7,20261201.0,Post hoc sensitivity
+LOO / holdout,10,CSS rank Spearman rho,1000.0,0.0705357142857143,0.6785714285714287,0.9642857142857144,,,clustered,,,,,,R7,20261201.0,Post hoc sensitivity
+LOO / holdout,10,TOSS top-five hit rate,1000.0,,,,731.0,0.731,clustered,,,,,,R7,20261201.0,Post hoc sensitivity
+LOO / holdout,10,Integrated2D_B top-five hit rate,1000.0,,,,914.0,0.914,clustered,,,,,,R7,20261201.0,Post hoc sensitivity
+LOO / holdout,10,CSS top-two hit rate,1000.0,,,,594.0,0.594,clustered,,,,,,R7,20261201.0,Post hoc sensitivity
+LOO / holdout,18,TOSS rank Spearman rho,1000.0,0.3532467532467533,0.851948051948052,0.9532792207792208,,,clustered,,,,,,R7,20261201.0,Post hoc sensitivity
+LOO / holdout,18,Integrated2D_B rank Spearman rho,1000.0,0.866168831168831,0.9532467532467532,0.9857467532467532,,,clustered,,,,,,R7,20261201.0,Post hoc sensitivity
+LOO / holdout,18,CSS rank Spearman rho,1000.0,0.1785714285714286,0.7500000000000002,0.9642857142857144,,,clustered,,,,,,R7,20261201.0,Post hoc sensitivity
+LOO / holdout,18,TOSS top-five hit rate,1000.0,,,,838.0,0.838,clustered,,,,,,R7,20261201.0,Post hoc sensitivity
+LOO / holdout,18,Integrated2D_B top-five hit rate,1000.0,,,,970.0,0.97,clustered,,,,,,R7,20261201.0,Post hoc sensitivity
+LOO / holdout,18,CSS top-two hit rate,1000.0,,,,668.0,0.668,clustered,,,,,,R7,20261201.0,Post hoc sensitivity
+New-compound error amplification,10,TOSS rank Spearman rho,1000.0,-0.0572402597402597,0.4928571428571428,0.83512987012987,,,clustered,,,,,,R7,20261201.0,Post hoc sensitivity
+New-compound error amplification,10,Integrated2D_B rank Spearman rho,1000.0,0.7129870129870131,0.864935064935065,0.9506493506493506,,,clustered,,,,,,R7,20261201.0,Post hoc sensitivity
+New-compound error amplification,10,CSS rank Spearman rho,1000.0,0.0714285714285714,0.6785714285714287,0.9642857142857144,,,clustered,,,,,,R7,20261201.0,Post hoc sensitivity
+New-compound error amplification,10,TOSS top-five hit rate,1000.0,,,,557.0,0.557,clustered,,,,,,R7,20261201.0,Post hoc sensitivity
+New-compound error amplification,10,Integrated2D_B top-five hit rate,1000.0,,,,800.0,0.8,clustered,,,,,,R7,20261201.0,Post hoc sensitivity
+New-compound error amplification,10,CSS top-two hit rate,1000.0,,,,657.0,0.657,clustered,,,,,,R7,20261201.0,Post hoc sensitivity
+New-compound error amplification,18,TOSS rank Spearman rho,1000.0,0.1752272727272727,0.7292207792207792,0.906525974025974,,,clustered,,,,,,R7,20261201.0,Post hoc sensitivity
+New-compound error amplification,18,Integrated2D_B rank Spearman rho,1000.0,0.8311688311688311,0.9272727272727272,0.9740584415584416,,,clustered,,,,,,R7,20261201.0,Post hoc sensitivity
+New-compound error amplification,18,CSS rank Spearman rho,1000.0,0.25,0.7857142857142859,0.9642857142857144,,,clustered,,,,,,R7,20261201.0,Post hoc sensitivity
+New-compound error amplification,18,TOSS top-five hit rate,1000.0,,,,667.0,0.667,clustered,,,,,,R7,20261201.0,Post hoc sensitivity
+New-compound error amplification,18,Integrated2D_B top-five hit rate,1000.0,,,,916.0,0.916,clustered,,,,,,R7,20261201.0,Post hoc sensitivity
+New-compound error amplification,18,CSS top-two hit rate,1000.0,,,,678.0,0.678,clustered,,,,,,R7,20261201.0,Post hoc sensitivity
+New-compound error amplification,10,TOSS rank Spearman rho,1000.0,0.0570454545454545,0.5389610389610389,0.8506818181818181,,,random,,,,,,R7,20261201.0,Post hoc sensitivity
+New-compound error amplification,10,Integrated2D_B rank Spearman rho,1000.0,0.7272727272727273,0.8753246753246753,0.9584415584415584,,,random,,,,,,R7,20261201.0,Post hoc sensitivity
+New-compound error amplification,10,CSS rank Spearman rho,1000.0,0.0357142857142857,0.642857142857143,0.9642857142857144,,,random,,,,,,R7,20261201.0,Post hoc sensitivity
+New-compound error amplification,10,TOSS top-five hit rate,1000.0,,,,571.0,0.571,random,,,,,,R7,20261201.0,Post hoc sensitivity
+New-compound error amplification,10,Integrated2D_B top-five hit rate,1000.0,,,,818.0,0.818,random,,,,,,R7,20261201.0,Post hoc sensitivity
+New-compound error amplification,10,CSS top-two hit rate,1000.0,,,,526.0,0.526,random,,,,,,R7,20261201.0,Post hoc sensitivity
+New-compound error amplification,18,TOSS rank Spearman rho,1000.0,0.3181818181818181,0.6896103896103896,0.9129870129870128,,,random,,,,,,R7,20261201.0,Post hoc sensitivity
+New-compound error amplification,18,Integrated2D_B rank Spearman rho,1000.0,0.8220454545454545,0.9233766233766234,0.974025974025974,,,random,,,,,,R7,20261201.0,Post hoc sensitivity
+New-compound error amplification,18,CSS rank Spearman rho,1000.0,0.2857142857142857,0.7857142857142859,0.9642857142857144,,,random,,,,,,R7,20261201.0,Post hoc sensitivity
+New-compound error amplification,18,TOSS top-five hit rate,1000.0,,,,768.0,0.768,random,,,,,,R7,20261201.0,Post hoc sensitivity
+New-compound error amplification,18,Integrated2D_B top-five hit rate,1000.0,,,,945.0,0.945,random,,,,,,R7,20261201.0,Post hoc sensitivity
+New-compound error amplification,18,CSS top-two hit rate,1000.0,,,,658.0,0.658,random,,,,,,R7,20261201.0,Post hoc sensitivity
+LOO / holdout,10,Absolute intercolumn Spearman rho difference,1000.0,-0.4727632490108521,0.0,0.4242424242424241,,,clustered,<0.4,5.0,-0.2553401614250363,0.0,0.2425462385738461,R7,20261201.0,Post hoc sensitivity
+LOO / holdout,10,Absolute intercolumn Spearman rho difference,1000.0,-0.4848484848484847,-0.012121212121212,0.4242424242424241,,,clustered,0.4–<0.7,8.0,-0.1757575757575757,0.0016650491919036,0.2242424242424242,R7,20261201.0,Post hoc sensitivity
+LOO / holdout,10,Absolute intercolumn Spearman rho difference,1000.0,-0.3726546349676812,-0.0484848484848484,0.2424242424242423,,,clustered,≥0.7,8.0,-0.2243555418049759,-0.0545454545454546,0.0399291450582712,R7,20261201.0,Post hoc sensitivity
+LOO / holdout,18,Absolute intercolumn Spearman rho difference,1000.0,-0.3242798009134969,-0.0135534155763197,0.2683178534571724,,,clustered,<0.4,5.0,-0.1678839211848289,-0.0156296255539213,0.1411015958780137,R7,20261201.0,Post hoc sensitivity
+LOO / holdout,18,Absolute intercolumn Spearman rho difference,1000.0,-0.3157894736842105,0.0061919504643963,0.2939634696973809,,,clustered,0.4–<0.7,8.0,-0.1218782249742002,0.0173123943040331,0.1798390472588082,R7,20261201.0,Post hoc sensitivity
+LOO / holdout,18,Absolute intercolumn Spearman rho difference,1000.0,-0.2951496388028896,-0.0572310136300929,0.1585437884793203,,,clustered,≥0.7,8.0,-0.1814242985057686,-0.066047471620227,0.0011003099628413,R7,20261201.0,Post hoc sensitivity
+New-compound error amplification,10,Absolute intercolumn Spearman rho difference,1000.0,-0.5353609197771182,-0.0121212121212121,0.4606060606060606,,,clustered,<0.4,5.0,-0.303030303030303,-0.0121212121212121,0.2547168027763787,R7,20261201.0,Post hoc sensitivity
+New-compound error amplification,10,Absolute intercolumn Spearman rho difference,1000.0,-0.6303030303030301,-0.0727272727272727,0.4363636363636363,,,clustered,0.4–<0.7,8.0,-0.3162498294028575,-0.0666666666666666,0.2358558708181997,R7,20261201.0,Post hoc sensitivity
+New-compound error amplification,10,Absolute intercolumn Spearman rho difference,1000.0,-0.6118777142543979,-0.1454545454545455,0.2424242424242423,,,clustered,≥0.7,8.0,-0.4226530174929183,-0.1515151515151515,-0.0181818181818182,R7,20261201.0,Post hoc sensitivity
+New-compound error amplification,18,Absolute intercolumn Spearman rho difference,1000.0,-0.4045407636738906,-0.0309597523219814,0.3013067765302994,,,clustered,<0.4,5.0,-0.2043689582324988,-0.0306435999458521,0.1474946288679884,R7,20261201.0,Post hoc sensitivity
+New-compound error amplification,18,Absolute intercolumn Spearman rho difference,1000.0,-0.426606262000139,-0.0530089310764508,0.3167628931952745,,,clustered,0.4–<0.7,8.0,-0.2184649835211811,-0.0488100847479082,0.1412912273678377,R7,20261201.0,Post hoc sensitivity
+New-compound error amplification,18,Absolute intercolumn Spearman rho difference,1000.0,-0.531412419592828,-0.168702272412771,0.109391124871001,,,clustered,≥0.7,8.0,-0.3434696845592036,-0.1823898189766709,-0.0629296284734154,R7,20261201.0,Post hoc sensitivity
+New-compound error amplification,10,Absolute intercolumn Spearman rho difference,1000.0,-0.4825535505164296,0.0041049721839798,0.509090909090909,,,random,<0.4,5.0,-0.2622326033843329,0.012121212121212,0.2789227895008187,R7,20261201.0,Post hoc sensitivity
+New-compound error amplification,10,Absolute intercolumn Spearman rho difference,1000.0,-0.5575757575757575,-0.0121212121212123,0.4969696969696969,,,random,0.4–<0.7,8.0,-0.2727272727272727,-0.0078617229067736,0.2672041198816938,R7,20261201.0,Post hoc sensitivity
+New-compound error amplification,10,Absolute intercolumn Spearman rho difference,1000.0,-0.5605101308595064,-0.1181403140950382,0.2181818181818182,,,random,≥0.7,8.0,-0.3637009364530447,-0.1212121212121212,-0.0105793125154073,R7,20261201.0,Post hoc sensitivity
+New-compound error amplification,18,Absolute intercolumn Spearman rho difference,1000.0,-0.3529927760577915,0.0144478844169246,0.3983726678597354,,,random,<0.4,5.0,-0.147761737861447,0.015440440377799,0.2106841172031314,R7,20261201.0,Post hoc sensitivity
+New-compound error amplification,18,Absolute intercolumn Spearman rho difference,1000.0,-0.4664602683178534,-0.022703818369453,0.3497442535893198,,,random,0.4–<0.7,8.0,-0.2012824455889719,-0.0141500957371689,0.2133370344156187,R7,20261201.0,Post hoc sensitivity
+New-compound error amplification,18,Absolute intercolumn Spearman rho difference,1000.0,-0.3770100228128517,-0.12432794779471,0.134167615502051,,,random,≥0.7,8.0,-0.2569917440660474,-0.1279669762641899,-0.0454056695971094,R7,20261201.0,Post hoc sensitivity
+All-compound error amplification,10,,,,,,,,clustered,,,,,,,,Not evaluated
+All-compound error amplification,18,,,,,,,,clustered,,,,,,,,Not evaluated

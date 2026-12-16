@@ -1,0 +1,40 @@
+{
+  "column": "RT SILICA",
+  "best_model": "ExtraTrees",
+  "best_candidate_id": "baseline_35086",
+  "best_stage": "baseline",
+  "pass_gate": true,
+  "loo_r2": 0.9353281792295386,
+  "loo_rmse": 0.317294623677543,
+  "loo_mae": 0.20352766091735605,
+  "test_r2": 0.9301242262707954,
+  "test_rmse": 0.3562781253546834,
+  "test_mae": 0.21594590254327903,
+  "n_total": 100,
+  "n_modeling": 85,
+  "n_internal_test": 15,
+  "n_features": 12,
+  "selected_features": [
+    "MolWt",
+    "BCUT2D_LOGPHI",
+    "BCUT2D_MRLOW",
+    "BertzCT",
+    "SMR_VSA5",
+    "FractionCSP3",
+    "NumAliphaticCarbocycles",
+    "fr_Ndealkylation1",
+    "fr_amide",
+    "fr_bicyclic",
+    "fr_pyridine",
+    "fr_quatN"
+  ],
+  "candidate_spec": {
+    "n_features": 12,
+    "corr_threshold": 0.98,
+    "feature_selection": "rfe",
+    "target_transform": "log1p",
+    "model_params": "{\"n_estimators\": 400, \"max_depth\": 8, \"min_samples_split\": 4}"
+  },
+  "internal_test_size": 0.15,
+  "model_selection_rule": "double gate: LOO CV R2 >= 0.85 and internal test R2 >= 0.85; otherwise weighted CV-dominant score"
+}

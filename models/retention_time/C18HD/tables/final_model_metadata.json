@@ -1,0 +1,43 @@
+{
+  "column": "RT C18HD",
+  "best_model": "GradientBoosting",
+  "best_candidate_id": "baseline_43659",
+  "best_stage": "baseline",
+  "pass_gate": true,
+  "loo_r2": 0.8537038517843591,
+  "loo_rmse": 0.4727460417555238,
+  "loo_mae": 0.37038175075214685,
+  "test_r2": 0.8551780979663536,
+  "test_rmse": 0.45996437923405215,
+  "test_mae": 0.3367336658202251,
+  "n_total": 101,
+  "n_modeling": 85,
+  "n_internal_test": 16,
+  "n_features": 15,
+  "selected_features": [
+    "qed",
+    "MaxPartialCharge",
+    "FpDensityMorgan1",
+    "BalabanJ",
+    "PEOE_VSA6",
+    "SlogP_VSA8",
+    "EState_VSA9",
+    "VSA_EState2",
+    "VSA_EState4",
+    "VSA_EState8",
+    "FractionCSP3",
+    "MolLogP",
+    "fr_NH0",
+    "fr_Ndealkylation1",
+    "fr_pyridine"
+  ],
+  "candidate_spec": {
+    "n_features": 15,
+    "corr_threshold": 0.98,
+    "feature_selection": "rfe",
+    "target_transform": "sqrt",
+    "model_params": "{\"n_estimators\": 100, \"learning_rate\": 0.1, \"max_depth\": 2, \"subsample\": 1.0}"
+  },
+  "internal_test_size": 0.15,
+  "model_selection_rule": "double gate: LOO CV R2 >= 0.85 and internal test R2 >= 0.85; otherwise weighted CV-dominant score"
+}

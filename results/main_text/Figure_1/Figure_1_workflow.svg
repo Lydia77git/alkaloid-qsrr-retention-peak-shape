@@ -1,0 +1,424 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="504pt" height="414pt" viewBox="0 0 504 414" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-16T10:18:09.057400</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.4, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 414 
+L 504 414 
+L 504 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 86 66 
+L 418 66 
+" clip-path="url(#pdf8078ba16)" style="fill: none; stroke: #6f7478; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 86 54 
+L 86 66 
+" clip-path="url(#pdf8078ba16)" style="fill: none; stroke: #6f7478; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_2">
+    <path d="M 86 66 
+Q 86 71.400879 86 75.851429 
+" clip-path="url(#pdf8078ba16)" style="fill: none; stroke: #6f7478; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 87.9 72.051429 
+L 86 75.851429 
+L 84.1 72.051429 
+z
+" clip-path="url(#pdf8078ba16)" style="fill: #6f7478; stroke: #6f7478; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 252 54 
+L 252 66 
+" clip-path="url(#pdf8078ba16)" style="fill: none; stroke: #6f7478; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 252 66 
+Q 252 71.400879 252 75.851429 
+" clip-path="url(#pdf8078ba16)" style="fill: none; stroke: #6f7478; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 253.9 72.051429 
+L 252 75.851429 
+L 250.1 72.051429 
+z
+" clip-path="url(#pdf8078ba16)" style="fill: #6f7478; stroke: #6f7478; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 418 54 
+L 418 66 
+" clip-path="url(#pdf8078ba16)" style="fill: none; stroke: #6f7478; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 418 66 
+Q 418 71.400879 418 75.851429 
+" clip-path="url(#pdf8078ba16)" style="fill: none; stroke: #6f7478; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 419.9 72.051429 
+L 418 75.851429 
+L 416.1 72.051429 
+z
+" clip-path="url(#pdf8078ba16)" style="fill: #6f7478; stroke: #6f7478; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 86 130 
+Q 86 137.400391 86 143.850452 
+" clip-path="url(#pdf8078ba16)" style="fill: none; stroke: #6f7478; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 87.9 140.050452 
+L 86 143.850452 
+L 84.1 140.050452 
+z
+" clip-path="url(#pdf8078ba16)" style="fill: #6f7478; stroke: #6f7478; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 86 202 
+Q 86 207.89856 86 212.84679 
+" clip-path="url(#pdf8078ba16)" style="fill: none; stroke: #6f7478; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 87.9 209.04679 
+L 86 212.84679 
+L 84.1 209.04679 
+z
+" clip-path="url(#pdf8078ba16)" style="fill: #6f7478; stroke: #6f7478; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 252 130 
+Q 252 137.400391 252 143.850452 
+" clip-path="url(#pdf8078ba16)" style="fill: none; stroke: #6f7478; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 253.9 140.050452 
+L 252 143.850452 
+L 250.1 140.050452 
+z
+" clip-path="url(#pdf8078ba16)" style="fill: #6f7478; stroke: #6f7478; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 252 202 
+Q 252 207.89856 252 212.84679 
+" clip-path="url(#pdf8078ba16)" style="fill: none; stroke: #6f7478; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 253.9 209.04679 
+L 252 212.84679 
+L 250.1 209.04679 
+z
+" clip-path="url(#pdf8078ba16)" style="fill: #6f7478; stroke: #6f7478; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 169 248 
+Q 169 253.89856 169 258.84679 
+" clip-path="url(#pdf8078ba16)" style="fill: none; stroke: #6f7478; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 170.9 255.04679 
+L 169 258.84679 
+L 167.1 255.04679 
+z
+" clip-path="url(#pdf8078ba16)" style="fill: #6f7478; stroke: #6f7478; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 252 326 
+Q 252 331.89856 252 336.84679 
+" clip-path="url(#pdf8078ba16)" style="fill: none; stroke: #6f7478; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 253.9 333.04679 
+L 252 336.84679 
+L 250.1 333.04679 
+z
+" clip-path="url(#pdf8078ba16)" style="fill: #6f7478; stroke: #6f7478; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 252 376 
+Q 252 381.400879 252 385.851429 
+" clip-path="url(#pdf8078ba16)" style="fill: none; stroke: #6f7478; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 253.9 382.051429 
+L 252 385.851429 
+L 250.1 382.051429 
+z
+" clip-path="url(#pdf8078ba16)" style="fill: #6f7478; stroke: #6f7478; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 12 54 
+L 160 54 
+L 160 11 
+L 12 11 
+z
+" clip-path="url(#pdf8078ba16)" style="fill: #f2f4f6; stroke: #7c8794; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 178 54 
+L 326 54 
+L 326 11 
+L 178 11 
+z
+" clip-path="url(#pdf8078ba16)" style="fill: #f2f4f6; stroke: #7c8794; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 344 54 
+L 492 54 
+L 492 11 
+L 344 11 
+z
+" clip-path="url(#pdf8078ba16)" style="fill: #f2f4f6; stroke: #7c8794; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 12 130 
+L 160 130 
+L 160 78 
+L 12 78 
+z
+" clip-path="url(#pdf8078ba16)" style="fill: #f1f7f2; stroke: #689476; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 178 130 
+L 326 130 
+L 326 78 
+L 178 78 
+z
+" clip-path="url(#pdf8078ba16)" style="fill: #fcf3f2; stroke: #c47d77; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 12 202 
+L 160 202 
+L 160 146 
+L 12 146 
+z
+" clip-path="url(#pdf8078ba16)" style="fill: #f1f7f2; stroke: #689476; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 178 202 
+L 326 202 
+L 326 146 
+L 178 146 
+z
+" clip-path="url(#pdf8078ba16)" style="fill: #fcf3f2; stroke: #c47d77; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 344 202 
+L 492 202 
+L 492 78 
+L 344 78 
+z
+" clip-path="url(#pdf8078ba16)" style="fill: #f0f5fa; stroke: #7397bd; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 353 131 
+L 483 131 
+L 483 108 
+L 353 108 
+z
+" clip-path="url(#pdf8078ba16)" style="fill: #ffffff; stroke-dasharray: 2.1,1.54; stroke-dashoffset: 0; stroke: #7397bd; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 353 162 
+L 483 162 
+L 483 139 
+L 353 139 
+z
+" clip-path="url(#pdf8078ba16)" style="fill: #ffffff; stroke-dasharray: 2.1,1.54; stroke-dashoffset: 0; stroke: #7397bd; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 353 193 
+L 483 193 
+L 483 170 
+L 353 170 
+z
+" clip-path="url(#pdf8078ba16)" style="fill: #ffffff; stroke-dasharray: 2.1,1.54; stroke-dashoffset: 0; stroke: #7397bd; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 12 248 
+L 326 248 
+L 326 215 
+L 12 215 
+z
+" clip-path="url(#pdf8078ba16)" style="fill: #fff9ed; stroke: #b9a474; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 12 326 
+L 492 326 
+L 492 261 
+L 12 261 
+z
+" clip-path="url(#pdf8078ba16)" style="fill: #f5f0f8; stroke: #9c84ae; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 21 320 
+L 248 320 
+L 248 282 
+L 21 282 
+z
+" clip-path="url(#pdf8078ba16)" style="fill: #ffffff; stroke-dasharray: 2.1,1.54; stroke-dashoffset: 0; stroke: #9c84ae; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 256 320 
+L 483 320 
+L 483 282 
+L 256 282 
+z
+" clip-path="url(#pdf8078ba16)" style="fill: #ffffff; stroke-dasharray: 2.1,1.54; stroke-dashoffset: 0; stroke: #9c84ae; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 12 376 
+L 492 376 
+L 492 339 
+L 12 339 
+z
+" clip-path="url(#pdf8078ba16)" style="fill: #ecf7f6; stroke: #57958e; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 48 408 
+L 456 408 
+L 456 388 
+L 48 388 
+z
+" clip-path="url(#pdf8078ba16)" style="fill: #fafafa; stroke-dasharray: 2.1,1.54; stroke-dashoffset: 0; stroke: #777777; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #38424d; font: 700 9.5px 'Arial'; text-anchor: middle" x="86" y="23.462578" transform="rotate(-0 86 23.462578)">Alkaloid structures</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #252b30; font: 8.2px 'Arial'; text-anchor: middle" x="86" y="41.083953" transform="rotate(-0 86 41.083953)">101 laboratory-prepared alkaloids</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #38424d; font: 700 9.5px 'Arial'; text-anchor: middle" x="252" y="23.462578" transform="rotate(-0 252 23.462578)">Molecular descriptors</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #252b30; font: 7px 'Arial'; text-anchor: middle" x="252" y="33.409609" transform="rotate(-0 252 33.409609)">ChemAxon standardization;</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #252b30; font: 7px 'Arial'; text-anchor: middle" x="252" y="41.809609" transform="rotate(-0 252 41.809609)">RDKit: 208 for retention,</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #252b30; font: 7px 'Arial'; text-anchor: middle" x="252" y="50.252266" transform="rotate(-0 252 50.252266)">≤400 for peak shape</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #38424d; font: 700 9.2px 'Arial'; text-anchor: middle" x="418" y="23.384813" transform="rotate(-0 418 23.384813)">Experimental measurements</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #252b30; font: 8.2px 'Arial'; text-anchor: middle" x="418" y="37.12175" transform="rotate(-0 418 37.12175)">RT and USP tailing factor,</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #252b30; font: 8.2px 'Arial'; text-anchor: middle" x="418" y="48.083953" transform="rotate(-0 418 48.083953)">10 systems</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #315a3d; font: 700 9.5px 'Arial'; text-anchor: middle" x="86" y="90.462578" transform="rotate(-0 86 90.462578)">Retention-time QSRR</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #252b30; font: 8.2px 'Arial'; text-anchor: middle" x="86" y="109.169797" transform="rotate(-0 86 109.169797)">Column-specific models;</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #252b30; font: 8.2px 'Arial'; text-anchor: middle" x="86" y="121.172359" transform="rotate(-0 86 121.172359)">LOO, repeated and nested CV</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #8e4843; font: 700 9.5px 'Arial'; text-anchor: middle" x="252" y="90.462578" transform="rotate(-0 252 90.462578)">Peak-shape risk</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #252b30; font: 8.2px 'Arial'; text-anchor: middle" x="252" y="109.172359" transform="rotate(-0 252 109.172359)">Column-specific Q70 classifiers;</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #252b30; font: 8.2px 'Arial'; text-anchor: middle" x="252" y="121.119828" transform="rotate(-0 252 121.119828)">nested-CV ROC AUC</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #315a3d; font: 700 9.5px 'Arial'; text-anchor: middle" x="86" y="158.462578" transform="rotate(-0 86 158.462578)">Real-sample application</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #252b30; font: 8.2px 'Arial'; text-anchor: start" x="22.3125" y="175.4" transform="rotate(-0 22.3125 175.4)">18 compounds from </text>
+   </g>
+   <g id="text_18">
+    <text style="fill: #252b30; font: italic 8.2px 'Arial'; text-anchor: start" x="96.8125" y="175.4" transform="rotate(-0 96.8125 175.4)">C. decumbens</text>
+   </g>
+   <g id="text_19">
+    <text style="fill: #252b30; font: 8.2px 'Arial'; text-anchor: middle" x="86" y="191.119828" transform="rotate(-0 86 191.119828)">→ predicted retention matrix</text>
+   </g>
+   <g id="text_20">
+    <text style="fill: #8e4843; font: 700 9.5px 'Arial'; text-anchor: middle" x="252" y="158.458125" transform="rotate(-0 252 158.458125)">Peak-quality score (PQS)</text>
+   </g>
+   <g id="text_21">
+    <text style="fill: #252b30; font: 8.2px 'Arial'; text-anchor: middle" x="252" y="172.119828" transform="rotate(-0 252 172.119828)">Fixed scale from column-level</text>
+   </g>
+   <g id="text_22">
+    <text style="fill: #252b30; font: 8.2px 'Arial'; text-anchor: start" x="202.0625" y="184.7" transform="rotate(-0 202.0625 184.7)">tailing (</text>
+   </g>
+   <g id="text_23">
+    <text style="fill: #252b30; font: italic 8.2px 'Arial'; text-anchor: start" x="228.5625" y="184.7" transform="rotate(-0 228.5625 184.7)">C</text>
+   </g>
+   <g id="text_24">
+    <text style="fill: #252b30; font: italic 7px 'Arial'; text-anchor: start" x="234.5" y="186.5" transform="rotate(-0 234.5 186.5)">c</text>
+   </g>
+   <g id="text_25">
+    <text style="fill: #252b30; font: 8.2px 'Arial'; text-anchor: start" x="238" y="184.7" transform="rotate(-0 238 184.7)">); structure-based</text>
+   </g>
+   <g id="text_26">
+    <text style="fill: #252b30; font: 8.2px 'Arial'; text-anchor: middle" x="252" y="196.12175" transform="rotate(-0 252 196.12175)">adjustment where AUC ≥ 0.75</text>
+   </g>
+   <g id="text_27">
+    <text style="fill: #345e87; font: 700 9px 'Arial'; text-anchor: middle" x="418" y="90.332969" transform="rotate(-0 418 90.332969)">Descriptor-based interpretation</text>
+   </g>
+   <g id="text_28">
+    <text style="fill: #252b30; font: 7.7px 'Arial'; text-anchor: middle" x="418" y="121.492375" transform="rotate(-0 418 121.492375)">Unified gradient boosting + SHAP</text>
+   </g>
+   <g id="text_29">
+    <text style="fill: #252b30; font: 7.7px 'Arial'; text-anchor: middle" x="418" y="152.49057" transform="rotate(-0 418 152.49057)">Retention correlation</text>
+   </g>
+   <g id="text_30">
+    <text style="fill: #252b30; font: 7.7px 'Arial'; text-anchor: middle" x="418" y="183.49057" transform="rotate(-0 418 183.49057)">Descriptor overlap</text>
+   </g>
+   <g id="text_31">
+    <text style="fill: #635133; font: 700 9.5px 'Arial'; text-anchor: middle" x="169" y="227.458125" transform="rotate(-0 169 227.458125)">Preparative feasibility gate</text>
+   </g>
+   <g id="text_32">
+    <text style="fill: #252b30; font: 8.2px 'Arial'; text-anchor: middle" x="169" y="241.62175" transform="rotate(-0 169 241.62175)">Seven systems measured at 3 µL; HILIC systems excluded</text>
+   </g>
+   <g id="text_33">
+    <text style="fill: #604671; font: 700 10.1px 'Arial'; text-anchor: middle" x="252" y="273.551828" transform="rotate(-0 252 273.551828)">Integrated recommendation</text>
+   </g>
+   <g id="text_34">
+    <text style="fill: #604671; font: 700 8.6px 'Arial'; text-anchor: middle" x="134.5" y="293.22525" transform="rotate(-0 134.5 293.22525)">Single-column ranking</text>
+   </g>
+   <g id="text_35">
+    <text style="fill: #252b30; font: 8.1px 'Arial'; text-anchor: middle" x="134.5" y="304.093977" transform="rotate(-0 134.5 304.093977)">CSS + PQS → ICRS</text>
+   </g>
+   <g id="text_36">
+    <text style="fill: #252b30; font: 7.7px 'Arial'; text-anchor: middle" x="134.5" y="313.945453" transform="rotate(-0 134.5 313.945453)">Pairwise resolution · early retention · window coverage</text>
+   </g>
+   <g id="text_37">
+    <text style="fill: #604671; font: 700 8.6px 'Arial'; text-anchor: middle" x="369.5" y="293.229281" transform="rotate(-0 369.5 293.229281)">Two-dimensional shortlist</text>
+   </g>
+   <g id="text_38">
+    <text style="fill: #252b30; font: 8.1px 'Arial'; text-anchor: middle" x="369.5" y="304.145867" transform="rotate(-0 369.5 304.145867)">TOSS + Pair PQS → top five pairs</text>
+   </g>
+   <g id="text_39">
+    <text style="fill: #252b30; font: 7.7px 'Arial'; text-anchor: middle" x="369.5" y="313.992375" transform="rotate(-0 369.5 313.992375)">Mean CSS · orthogonality · conflict rescue · 2D coverage</text>
+   </g>
+   <g id="text_40">
+    <text style="fill: #286863; font: 700 10.1px 'Arial'; text-anchor: middle" x="252" y="351.618109" transform="rotate(-0 252 351.618109)">Validation</text>
+   </g>
+   <g id="text_41">
+    <text style="fill: #252b30; font: 8px 'Arial'; text-anchor: middle" x="252" y="362.07" transform="rotate(-0 252 362.07)">Measured retention of the real sample (three comparison levels) · 1,000 simulated mixtures of training compounds</text>
+   </g>
+   <g id="text_42">
+    <text style="fill: #252b30; font: 8px 'Arial'; text-anchor: middle" x="252" y="371.57" transform="rotate(-0 252 371.57)">Loading test of four standards (0.5–5 µL)</text>
+   </g>
+   <g id="text_43">
+    <text style="fill: #555555; font: 8px 'Arial'; text-anchor: middle" x="252" y="400.07" transform="rotate(-0 252 400.07)">Next step, not part of this study: scouting injections of shortlisted systems → preparative scale-up</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pdf8078ba16">
+   <rect x="0" y="0" width="504" height="414"/>
+  </clipPath>
+ </defs>
+</svg>

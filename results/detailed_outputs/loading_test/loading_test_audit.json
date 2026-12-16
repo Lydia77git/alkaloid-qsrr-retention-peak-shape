@@ -1,0 +1,92 @@
+{
+  "sha256": {
+    "QSRR_load.txt": "4719564ea2c129c56def0c79e6cf80dff6b80e48846bff5bbb2e94d82a73e1de",
+    "QSRR_load_duplicates.txt": "a9dda03c0b3dc70e52acede61ffcc20d187467d2cb75e4750da32f42261f3b9c"
+  },
+  "main_rows": 141,
+  "duplicate_rows": 41,
+  "no_peak_rows": 2,
+  "table_rows": 116,
+  "paired_single_peak": 15,
+  "included_pairs": 12,
+  "included_pairs_by_system": {
+    "C18HCE": 3,
+    "FC8HL": 3,
+    "HSCX": 3,
+    "NBA": 3
+  },
+  "max_absolute_delta_Tf": 0.021958000000000144,
+  "pooled_sd": 0.006306084771274512,
+  "threshold_proximity": [
+    {
+      "system": "C18HCE",
+      "Q70": 1.1381298,
+      "n": 77,
+      "n_within_2SD": 4,
+      "fraction_within_2SD": 0.05194805194805195
+    },
+    {
+      "system": "C18HD",
+      "Q70": 2.3065202,
+      "n": 67,
+      "n_within_2SD": 1,
+      "fraction_within_2SD": 0.014925373134328358
+    },
+    {
+      "system": "C8CE",
+      "Q70": 1.2179307,
+      "n": 54,
+      "n_within_2SD": 2,
+      "fraction_within_2SD": 0.037037037037037035
+    },
+    {
+      "system": "CYS",
+      "Q70": 1.1371126,
+      "n": 59,
+      "n_within_2SD": 10,
+      "fraction_within_2SD": 0.1694915254237288
+    },
+    {
+      "system": "FC8HL",
+      "Q70": 1.144226,
+      "n": 46,
+      "n_within_2SD": 6,
+      "fraction_within_2SD": 0.13043478260869565
+    },
+    {
+      "system": "HSCX",
+      "Q70": 1.1601605,
+      "n": 38,
+      "n_within_2SD": 3,
+      "fraction_within_2SD": 0.07894736842105263
+    },
+    {
+      "system": "NBA",
+      "Q70": 1.2568646,
+      "n": 65,
+      "n_within_2SD": 8,
+      "fraction_within_2SD": 0.12307692307692308
+    },
+    {
+      "system": "PHPCE",
+      "Q70": 1.672676,
+      "n": 61,
+      "n_within_2SD": 3,
+      "fraction_within_2SD": 0.04918032786885246
+    },
+    {
+      "system": "SILICA",
+      "Q70": 0.87707402,
+      "n": 53,
+      "n_within_2SD": 6,
+      "fraction_within_2SD": 0.11320754716981132
+    },
+    {
+      "system": "XAmide",
+      "Q70": 1.264324,
+      "n": 46,
+      "n_within_2SD": 2,
+      "fraction_within_2SD": 0.043478260869565216
+    }
+  ]
+}
