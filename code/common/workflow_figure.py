@@ -27,7 +27,7 @@ from figure_fonts import use_arial
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "rendered_figures"
 STEM = "Figure_1_workflow"
-WIDTH, HEIGHT, DPI = 504, 414, 600  # typographic points
+WIDTH, HEIGHT, DPI = 504, 393, 600  # typographic points
 INK, CONNECTOR = "#252B30", "#6F7478"
 PALETTE = {
     "input": ("#F2F4F6", "#7C8794", "#38424D"),
@@ -49,7 +49,7 @@ def workflow():
         "figure.facecolor": "white",
     })
     fig = plt.figure(figsize=(WIDTH / 72, HEIGHT / 72), dpi=144)
-    ax = fig.add_axes([0, 0, 1, 1], xlim=(0, WIDTH), ylim=(0, HEIGHT))
+    ax = fig.add_axes([0, 0, 1, 1], xlim=(0, WIDTH), ylim=(30, 30 + HEIGHT))
     ax.axis("off")
     renderer = fig.canvas.get_renderer()
     text_boxes = []
@@ -81,7 +81,7 @@ def workflow():
             text_boxes.append((artist, box))
             x += width
 
-    def block(x, y, w, h, title, palette, title_size=9.5):
+    def block(x, y, w, h, title, palette, title_size=10):
         fill, edge, title_color = PALETTE[palette]
         box = rectangle(x, y, w, h, fill, edge)
         centered(box, y + h - 10, title, size=title_size, color=title_color, bold=True)
@@ -96,18 +96,18 @@ def workflow():
                                     color=CONNECTOR, linewidth=.85,
                                     shrinkA=0, shrinkB=1.2, zorder=1))
 
-    left, middle, right = 12, 178, 344
-    col_width = 148
-    centers = [x + col_width / 2 for x in (left, middle, right)]
-    box = block(left, 360, col_width, 43, "Alkaloid structures", "input")
-    centered(box, 375, "101 laboratory-prepared alkaloids")
-    box = block(middle, 360, col_width, 43, "Molecular descriptors", "input")
-    centered(box, 382.4, "ChemAxon standardization;", size=7)
-    centered(box, 374, "RDKit: 208 for retention,", size=7)
-    centered(box, 365.6, "≤400 for peak shape", size=7)
-    box = block(right, 360, col_width, 43, "Experimental measurements", "input", 9.2)
-    centered(box, 379, "RT and USP tailing factor,")
-    centered(box, 368, "10 systems")
+    left, middle, right = 12, 173, 334
+    col_width, right_width = 149, 158
+    centers = [left + col_width / 2, middle + col_width / 2, right + right_width / 2]
+    box = block(left, 360, col_width, 52, "Alkaloid structures", "input")
+    centered(box, 379, "101 laboratory-prepared alkaloids")
+    box = block(middle, 360, col_width, 52, "Molecular descriptors", "input")
+    centered(box, 389, "ChemAxon standardization;")
+    centered(box, 378, "RDKit: 208 for retention,")
+    centered(box, 367, "≤400 for peak shape")
+    box = block(right, 360, right_width, 52, "Experimental measurements", "input")
+    centered(box, 385, "RT and USP tailing factor,")
+    centered(box, 373, "10 systems")
 
     tail((centers[0], 348), (centers[-1], 348))
     for x in centers:
@@ -133,7 +133,7 @@ def workflow():
     inline(box, 229.3, [
         ("tailing (", 8.2, False, 0),
         ("C", 8.2, True, 0),
-        ("c", 7.0, True, -1.8),
+        ("c", 8.0, True, -1.8),
         ("); structure-based", 8.2, False, 0),
     ])
     centered(box, 220, "adjustment where AUC ≥ 0.75")
@@ -142,15 +142,15 @@ def workflow():
         arrow((x, 284), (x, 268))
         arrow((x, 212), (x, 199))
 
-    block(right, 212, col_width, 124, "Descriptor-based interpretation", "interpretation", 9)
+    block(right, 212, right_width, 124, "Descriptor-based interpretation", "interpretation")
     for y, label in [(283, "Unified gradient boosting + SHAP"),
                      (252, "Retention correlation"), (221, "Descriptor overlap")]:
-        box = rectangle(353, y, 130, 23, "white", PALETTE["interpretation"][1], dashed=True)
-        centered(box, y + 11.5, label, size=7.7)
+        box = rectangle(right + 9, y, right_width - 18, 23, "white", PALETTE["interpretation"][1], dashed=True)
+        centered(box, y + 11.5, label)
 
-    box = block(12, 166, 314, 33, "Preparative feasibility gate", "gate")
+    box = block(12, 166, 310, 33, "Preparative feasibility gate", "gate")
     centered(box, 174.5, "Seven systems measured at 3 µL; HILIC systems excluded")
-    arrow((169, 166), (169, 153))
+    arrow((167, 166), (167, 153))
 
     block(12, 88, 480, 65, "Integrated recommendation", "recommendation", 10.1)
     for x, label, formula, detail in [
@@ -160,9 +160,9 @@ def workflow():
          "Mean CSS · orthogonality · conflict rescue · 2D coverage"),
     ]:
         box = rectangle(x, 94, 227, 38, "white", PALETTE["recommendation"][1], dashed=True)
-        centered(box, 123, label, size=8.6, color=PALETTE["recommendation"][2], bold=True)
-        centered(box, 112, formula, size=8.1)
-        centered(box, 102, detail, size=7.7)
+        centered(box, 123, label, size=9.8, color=PALETTE["recommendation"][2], bold=True)
+        centered(box, 112, formula, size=8.2)
+        centered(box, 102, detail, size=8.0)
 
     arrow((252, 88), (252, 75))
     box = block(12, 38, 480, 37, "Validation", "validation", 10.1)
@@ -170,15 +170,10 @@ def workflow():
              "1,000 simulated mixtures of training compounds", size=8.0)
     centered(box, 44.5, "Loading test of four standards (0.5–5 µL)", size=8.0)
 
-    arrow((252, 38), (252, 26))
-    box = rectangle(48, 6, 408, 20, "#FAFAFA", "#777777", dashed=True)
-    centered(box, 16, "Next step, not part of this study: scouting injections of shortlisted systems → preparative scale-up",
-             size=8.0, color="#555555")
-
     fig.canvas.draw()
     for artist, (x, y, w, h) in text_boxes:
         bounds = artist.get_window_extent(renderer).transformed(ax.transData.inverted())
-        assert artist.get_fontsize() >= 7
+        assert artist.get_fontsize() >= 8
         assert (bounds.x0 >= x + 3 and bounds.x1 <= x + w - 3
                 and bounds.y0 >= y + 2 and bounds.y1 <= y + h - 2), (artist.get_text(), bounds)
     return fig

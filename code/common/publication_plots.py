@@ -20,6 +20,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.colors import LinearSegmentedColormap
 from matplotlib.lines import Line2D
+from matplotlib.layout_engine import ConstrainedLayoutEngine
 from matplotlib.patches import Patch
 from matplotlib.text import Text
 import numpy as np
@@ -220,7 +221,8 @@ def figure4():
     c.set_yticks(range(7),COLUMNS)
     c.tick_params(length=0)
     c.spines[["left","bottom"]].set_visible(False)
-    fig.colorbar(artist,ax=c,shrink=.79,pad=.045).set_label("Integrated 2D score")
+    colorbar=fig.colorbar(artist,ax=c,shrink=.79,pad=.045)
+    colorbar.set_label("Integrated 2D score")
     data=load("Figure_4D").sort_values("rank_scheme_S_A")
     y=np.arange(len(data))
     left=np.zeros(len(y))
@@ -233,11 +235,28 @@ def figure4():
     d.set(yticks=y,yticklabels=data.Pair,xlim=(0,1.03),xlabel="Weighted TOSS components and pair PQS")
     d.invert_yaxis()
     d.legend(loc="lower center",bbox_to_anchor=(.5,1.00),ncol=2,handlelength=1.1,columnspacing=.7,labelspacing=.35)
+    class HeatmapLayout(ConstrainedLayoutEngine):
+        """Keep C and its scale together after each backend lays out the panels."""
+
+        def execute(self, figure):
+            layout = super().execute(figure)
+            shift = a.get_position().x0 - c.get_position().x0
+            for axis in (c, colorbar.ax):
+                position = axis.get_position(original=True)
+                axis.set_position(position.translated(shift, 0))
+                axis.set_in_layout(True)
+            return layout
+
+    fig.set_layout_engine(HeatmapLayout())
     export(fig,"Figure_4")
 
 
+@matplotlib.rc_context({
+    "font.size": 8, "axes.labelsize": 9, "xtick.labelsize": 8,
+    "ytick.labelsize": 8, "legend.fontsize": 8,
+})
 def figure6():
-    fig=plt.figure(figsize=(7,7.45),layout="constrained")
+    fig=plt.figure(figsize=(7,8.1),layout="constrained")
     g=fig.add_gridspec(3,1,height_ratios=(1.05,1.38,.95))
     a,b,c=(fig.add_subplot(g[i]) for i in range(3))
     for ax,letter in zip((a,b,c),"ABC"):
